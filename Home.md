@@ -8,9 +8,12 @@ This is a benchmark based on the top 2,000 popular apps, hence using 11 gift wra
 | 0.25   	| 0.25     	| 2        	| 169         	| 276.73    	| 612      	|
 |        	|          	|          	|             	|           	|          	|
 
-## Remarks
+## Parameters
 
 The parameters are represented by the pair (factor, exponent).
+
 The pair of values (0, 0) serves as a baseline to test the weights in the scoring formula.
+
+## Results
 
 The results are statistics (min, median, mean, max) about the rank of the retrieved app.
