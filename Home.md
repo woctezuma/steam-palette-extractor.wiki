@@ -1,12 +1,16 @@
 This is a benchmark based on the top 2,000 popular apps, hence using 11 gift wrappings.
 
-The parameters are represented by the pair (factor, exponent).
-The results are statistics (min, median, mean, max) about the rank of the retrieved app.
-
-The pair of values (0, 0) serves as a baseline to test the weights in the scoring formula.
+## Table
 
 | Factor 	| Exponent 	| Min Rank 	| Median Rank 	| Mean Rank 	| Max Rank 	|
 |--------	|----------	|----------	|-------------	|-----------	|----------	|
 | 0      	| 0        	| 2        	| 178         	| 263.45    	| 691      	|
 | 0.25   	| 0.25     	| 2        	| 169         	| 276.73    	| 612      	|
 |        	|          	|          	|             	|           	|          	|
+
+## Remarks
+
+The parameters are represented by the pair (factor, exponent).
+The results are statistics (min, median, mean, max) about the rank of the retrieved app.
+
+NB: The pair of values (0, 0) serves as a baseline to test the weights in the scoring formula.
