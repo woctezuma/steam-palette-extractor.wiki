@@ -1,6 +1,7 @@
 This is a benchmark based on the top 2,000 popular apps, hence using 11 gift wrappings.
 
-The parameters are (factor, exponent) and the results are statistics about the rank of the retrieved app.
+The parameters are represented by the pair (factor, exponent).
+The results are statistics (min, median, mean, max) about the rank of the retrieved app.
 
 The pair of values (0, 0) serves as a baseline to test the weights in the scoring formula.
 
