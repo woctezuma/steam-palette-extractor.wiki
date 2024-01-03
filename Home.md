@@ -1,4 +1,4 @@
-This is a benchmark based on the top 2,000 popular apps, hence using 11 gift wrappings out of 17.
+This is a benchmark based on the top 2,000 popular apps, which leads to using 11 gift wrappings out of 17.
 
 ## Table
 
