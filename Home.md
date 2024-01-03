@@ -16,4 +16,4 @@ The pair of values (0, 0) serves as a baseline for the optimization of these par
 
 ## Results
 
-The results are statistics (min, median, mean, max) about the rank of the retrieved app.
+The results are statistics (min, median, mean, max) about the rank of the retrieved apps.
