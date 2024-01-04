@@ -19,7 +19,7 @@ This is a benchmark based on the top 2,000 popular apps, which leads to using 11
 
 ## Parameters
 
-The parameters are represented by the pair (factor, exponent).
+The parameters are represented by the pair (exponent, factor).
 
 The pair of values (0, 0) serves as a baseline for the optimization of these parameters in the scoring formula.
 
