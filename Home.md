@@ -7,6 +7,7 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
 | 0.00     	| 0.00   	|         	|          	|       	|       	|       	|
+| 0.64 | 0.14 | 13 | 1173 | 1950.29 | 6306 | 9442.29 |
 |          	|        	|          	|             	|            	|          	|             	|
 
 ### Top 2,000
