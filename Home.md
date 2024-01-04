@@ -35,4 +35,4 @@ The parameters are represented by the pair (exponent, factor). The pair of value
 
 The results are shown as:
 - statistics (min, median, mean, max) about the rank of the retrieved apps,
-- a score which is the sum of these statistics.
+- a score which is the sum of these statistics. The lower the score, the better.
