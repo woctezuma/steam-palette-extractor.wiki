@@ -22,7 +22,7 @@ This is a benchmark based on the top 2,000 popular apps, which leads to using 11
 
 ### Parameters
 
-The parameters are represented by the pair (exponent, factor). The pair of values (0.00, 0.00) serves as a baseline, as this means indices in the color palettes are not taken into account in the formula.
+The parameters are represented by the pair (exponent, factor). The pair of values (0.00, 0.00) serves as a baseline, as this means that the indices in the color palettes are not taken into account to weight color distances in the formula for palette distances.
 
 ### Results
 
