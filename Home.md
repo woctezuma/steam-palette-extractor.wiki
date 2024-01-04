@@ -1,6 +1,14 @@
-This is a benchmark based on the top 2,000 popular apps, which leads to using 11 gift wrappings out of 17.
+## Top 20,000
 
-## Table
+This is a benchmark based on the top 20,000 popular apps, which leads to using all of the 17 gift wrappings.
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+|          	|        	|          	|             	|            	|          	|             	|
+
+## Top 2,000
+
+This is a benchmark based on the top 2,000 popular apps, which leads to using 11 gift wrappings out of 17.
 
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
@@ -17,4 +25,6 @@ The pair of values (0, 0) serves as a baseline for the optimization of these par
 
 ## Results
 
-The results are statistics (min, median, mean, max) about the rank of the retrieved apps.
+The results are shown as:
+- statistics (min, median, mean, max) about the rank of the retrieved apps,
+- a score which is the sum of these statistics.
