@@ -25,6 +25,13 @@ This is a benchmark based on the top 2,000 popular apps, which leads to using 11
 | 0.18 | 0.98 | **1** | **132** | 428.00 | 1400 | 1961.00 |
 |          	|        	|          	|             	|            	|          	|             	|
 
+#### Using raw HSV
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+| 0.00     	| 0.00     	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
+
 #### Using linearized HSV
 
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
@@ -51,6 +58,13 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 | 0.09     	| 0.49     	| 7     	| 1432     	| 2574.18     	| 13138     	| 17151.18     	|
 | 0.46 | 0.11 | 8 | 1364 | 2628.47 | 13599 | 17599.47 |
 | 0.97 | 0.33 | 14 | 1167 | 3079.82 | 15365 | 19625.82 |
+|          	|        	|          	|             	|            	|          	|             	|
+
+#### Using raw HSV
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+| 0.00     	| 0.00     	|          	|             	|            	|          	|             	|
 |          	|        	|          	|             	|            	|          	|             	|
 
 #### Using linearized HSV
