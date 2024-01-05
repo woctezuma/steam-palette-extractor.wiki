@@ -16,6 +16,16 @@ The results are shown as:
 
 This is a benchmark based on the top 2,000 popular apps, which leads to using 11 gift wrappings out of 17.
 
+#### Using RGB
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+| 0.00     	| 0.00   	| /        	| ///         	| ///.// 	| ///      	| ////.//     	|
+|          	|        	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
+
+#### Using linearized HSV
+
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
 | 0.00     	| 0.00   	| **2**        	| 178         	| 263.45 	| 691      	| 1134.45     	|
@@ -30,6 +40,16 @@ NB: I have run hundreds of trials with `optuna` for this benchmark, thanks to th
 ### Top 20,000
 
 This is a benchmark based on the top 20,000 popular apps, which leads to using all of the 17 gift wrappings.
+
+#### Using RGB
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+| 0.00     	| 0.00   	| /        	| ///         	| ///.// 	| ///      	| ////.//     	|
+|          	|        	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
+
+#### Using linearized HSV
 
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
