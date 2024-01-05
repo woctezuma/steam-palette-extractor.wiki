@@ -1,3 +1,15 @@
+## Legend
+
+### Parameters
+
+The parameters are represented by the pair (exponent, factor). The pair of values (0.00, 0.00) serves as a baseline, as this means that the indices in the color palettes are not taken into account to weigh color distances in the formula for palette distances.
+
+### Results
+
+The results are shown as:
+- statistics (min, median, mean, max) about the rank of the retrieved apps,
+- a score which is the sum of these statistics. The lower the score, the better.
+
 ## Benchmark
 
 ### Top 2,000
@@ -26,15 +38,3 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 |          	|        	|          	|             	|            	|          	|             	|
 
 NB: I have not run many trials with `optuna` for this benchmark, due to the long time required for each trial (~ 9 minutes).
-
-## Legend
-
-### Parameters
-
-The parameters are represented by the pair (exponent, factor). The pair of values (0.00, 0.00) serves as a baseline, as this means that the indices in the color palettes are not taken into account to weigh color distances in the formula for palette distances.
-
-### Results
-
-The results are shown as:
-- statistics (min, median, mean, max) about the rank of the retrieved apps,
-- a score which is the sum of these statistics. The lower the score, the better.
