@@ -1,5 +1,17 @@
 ## Benchmark
 
+### Top 2,000
+
+This is a benchmark based on the top 2,000 popular apps, which leads to using 11 gift wrappings out of 17.
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+| 0.00     	| 0.00   	| **2**        	| 178         	| **263.45** 	| 691      	| 1134.45     	|
+|          	|        	|          	|             	|            	|          	|             	|
+| 0.49     	| 0.08     	| **2**     	| **168**     	| 273.45     	| 605    	| **1048.45** |
+| 0.90 | 0.04 | **2** | 169 | 273.73 | **604** | 1048.73 |
+|          	|        	|          	|             	|            	|          	|             	|
+
 ### Top 20,000
 
 This is a benchmark based on the top 20,000 popular apps, which leads to using all of the 17 gift wrappings.
@@ -14,18 +26,6 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 |          	|        	|          	|             	|            	|          	|             	|
 
 NB: I have not run many trials with `optuna` for this benchmark, due to the long time required for each trial (~ 9 minutes).
-
-### Top 2,000
-
-This is a benchmark based on the top 2,000 popular apps, which leads to using 11 gift wrappings out of 17.
-
-| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
-|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
-| 0.00     	| 0.00   	| **2**        	| 178         	| **263.45** 	| 691      	| 1134.45     	|
-|          	|        	|          	|             	|            	|          	|             	|
-| 0.49     	| 0.08     	| **2**     	| **168**     	| 273.45     	| 605    	| **1048.45** |
-| 0.90 | 0.04 | **2** | 169 | 273.73 | **604** | 1048.73 |
-|          	|        	|          	|             	|            	|          	|             	|
 
 ## Legend
 
