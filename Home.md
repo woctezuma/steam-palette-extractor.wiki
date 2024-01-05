@@ -48,7 +48,7 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
 | 0.00     	| 0.00   	| /        	| ///         	| ///.// 	| ///      	| ////.//     	|
 |          	|        	|          	|             	|            	|          	|             	|
-| 0.09 | 0.49 | 7 | 1432 | 2574.18 | 13138 | 17151.18 |
+| 0.09     	| 0.49     	| **7**     	| 1432     	| 2574.18     	| 13138     	| 17151.18     	|
 |          	|        	|          	|             	|            	|          	|             	|
 
 #### Using linearized HSV
@@ -59,7 +59,7 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 |          	|        	|          	|             	|            	|          	|             	|
 | 0.57 | 0.05 | 17 | 1034 | 1839.00 | 6501 | 9391.00 |
 | 0.23 | 0.32 | 16 | 1084 | 1875.59 | 6299 | **9274.59** |
-| 0.32 | 0.21 | **15** | 1088 | 1881.29 | **6294** | 9278.29 |
+| 0.32 | 0.21 | 15 | 1088 | 1881.29 | **6294** | 9278.29 |
 |          	|        	|          	|             	|            	|          	|             	|
 
 NB: I have not run many trials with `optuna` for this benchmark, due to the long time required for each trial (~ 9 minutes).
