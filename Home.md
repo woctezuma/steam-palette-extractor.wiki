@@ -32,6 +32,7 @@ This is a benchmark based on the top 2,000 popular apps, which leads to using 11
 | 0.00     	| 0.00     	|          	|             	|            	|          	|             	|
 |          	|        	|          	|             	|            	|          	|             	|
 | 0.80     	| 0.06     	| 2     	| **87**     	| 297.91    	| 1102     	| 1488.91    	|
+| 0.03 | 0.64 | 2 | 90 | 283.36 | 1074 | 1449.36 |
 |          	|        	|          	|             	|            	|          	|             	|
 
 #### Using linearized HSV
