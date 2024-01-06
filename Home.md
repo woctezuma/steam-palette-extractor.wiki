@@ -31,6 +31,8 @@ This is a benchmark based on the top 2,000 popular apps, which leads to using 11
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
 | 0.00     	| 0.00     	|          	|             	|            	|          	|             	|
 |          	|        	|          	|             	|            	|          	|             	|
+| 0.80 | 0.06 | 2 | 87 | 297.91 | 1102 | 1488.91 |
+|          	|        	|          	|             	|            	|          	|             	|
 
 #### Using linearized HSV
 
@@ -65,6 +67,7 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
 | 0.00     	| 0.00     	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
 |          	|        	|          	|             	|            	|          	|             	|
 
 #### Using linearized HSV
