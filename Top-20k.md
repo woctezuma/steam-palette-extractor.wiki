@@ -19,7 +19,7 @@ For this benchmark with `optuna`, each trial requires 3 to 5 seconds.
 
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
 |----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
-| 0.00     	| 0.00     	|          	|             	|            	|          	|             	|
+| 0.00     	| 0.00     	| 14     	| 782     	| 2247.35     	| 12068     	| 15111.35     	|
 |          	|        	|          	|             	|            	|          	|             	|
 |          	|        	|          	|             	|            	|          	|             	|
 
