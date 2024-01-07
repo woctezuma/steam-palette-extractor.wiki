@@ -46,7 +46,7 @@ This is a benchmark based on the top 2,000 popular apps, which leads to using 11
 | 0.49     	| 0.08     	| 2     	| 168     	| 273.45     	| 605    	| **1048.45**   |
 |          	|        	|          	|             	|            	|          	|             	|
 
-NB: I have run hundreds of trials with `optuna` for this benchmark, thanks to the short time required for each (~ 3 seconds).
+NB: I have run hundreds of trials with `optuna` for this benchmark, thanks to the short time required for each (~ 2 - 3 seconds).
 
 ### Top 20,000
 
