@@ -4,6 +4,20 @@ This is a benchmark based on the ~ 100,000 apps, i.e. **without any constraint**
 
 For this benchmark with `optuna`, each trial requires ~ 12 seconds.
 
+#### Using RGB
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+|          	|        	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
+
+#### Using raw HSV
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+|          	|        	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
+
 #### Using linearized HSV
 
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
