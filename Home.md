@@ -89,7 +89,7 @@ For this benchmark with `optuna`, each trial requires 3 to 5 seconds.
 
 This is a benchmark based on the ~ 100,000 apps, i.e. **without any constraint**, which leads to using all of the 17 gift wrappings.
 
-For this benchmark with `optuna`, each trial requires 12 to 15 seconds.
+For this benchmark with `optuna`, each trial requires ~ 12 seconds.
 
 #### Using linearized HSV
 
