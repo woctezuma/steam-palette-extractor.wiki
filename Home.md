@@ -84,3 +84,17 @@ For this benchmark with `optuna`, each trial requires 3 to 5 seconds.
 | 0.50     	| 0.09     	| 18     	| 1063     	| 1864.53     	| **6272**     	| 9217.53 	|
 | 0.45     	| 0.10     	| 18     	| 1061     	| 1862.35     	| 6273     	| **9214.35** 	|
 |          	|        	|          	|             	|            	|          	|             	|
+
+### Top 100,000 (no constraint)
+
+This is a benchmark based on all the ~ 100,000 apps, i.e. without any constraint, which leads to using 17 gift wrappings out of 17.
+
+For this benchmark with `optuna`, each trial requires 12 to 15 seconds.
+
+#### Using linearized HSV
+
+| Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
+|----------	|--------	|----------	|-------------	|------------	|----------	|-------------	|
+| 0.00     	| 0.00     	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
+|          	|        	|          	|             	|            	|          	|             	|
