@@ -16,6 +16,8 @@ The results are shown as:
 
 This is a benchmark based on the top 2,000 popular apps, which leads to using 11 gift wrappings out of 17.
 
+For this benchmark with `optuna`, each trial requires 2 to 3 seconds.
+
 #### Using RGB
 
 | Exponent 	| Factor 	| Min Rank 	| Median Rank 	| Mean Rank  	| Max Rank 	| Score (sum) 	|
@@ -47,11 +49,11 @@ This is a benchmark based on the top 2,000 popular apps, which leads to using 11
 | 0.49     	| 0.08     	| 2     	| 168     	| 273.45     	| 605    	| **1048.45**   |
 |          	|        	|          	|             	|            	|          	|             	|
 
-NB: I have run hundreds of trials with `optuna` for this benchmark, thanks to the short time required for each (2 to 3 seconds).
-
 ### Top 20,000
 
 This is a benchmark based on the top 20,000 popular apps, which leads to using all of the 17 gift wrappings.
+
+For this benchmark with `optuna`, each trial requires 3 to 5 seconds.
 
 #### Using RGB
 
@@ -82,5 +84,3 @@ This is a benchmark based on the top 20,000 popular apps, which leads to using a
 | 0.32     	| 0.21     	| 15     	| 1088     	| 1881.29     	| **6294**     	| 9278.29     	|
 | 0.23     	| 0.32     	| 16     	| 1084     	| 1875.59     	| 6299     	| **9274.59**   |
 |          	|        	|          	|             	|            	|          	|             	|
-
-NB: I have not run many trials with `optuna` for this benchmark, due to the long time required for each trial (~ 9 minutes).
