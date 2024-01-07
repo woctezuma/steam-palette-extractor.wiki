@@ -12,7 +12,7 @@ The results are shown as:
 
 A few benchmarks are shown below:
 - [Top 100,000](https://github.com/woctezuma/steam-palette-extractor/wiki/Top-100k): a benchmark without any popularity-based constraint,
-- [Top 67,000](https://github.com/woctezuma/steam-palette-extractor/wiki/Top-67k): a benchmark based on all the ~ 66,659 popular apps,
+- [Top 67,000](https://github.com/woctezuma/steam-palette-extractor/wiki/Top-67k): a benchmark based on all the 66,659 popular apps,
 - [Top 20,000](https://github.com/woctezuma/steam-palette-extractor/wiki/Top-20k): a benchmark based on the top 20,000 popular apps,
 - [Top 2,000](https://github.com/woctezuma/steam-palette-extractor/wiki/Top-2k): a benchmark based on the top 2,000 popular apps.
 
