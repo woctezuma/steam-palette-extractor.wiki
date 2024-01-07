@@ -87,7 +87,7 @@ For this benchmark with `optuna`, each trial requires 3 to 5 seconds.
 
 ### Top 100,000 (no constraint)
 
-This is a benchmark based on all the ~ 100,000 apps, i.e. without any constraint, which leads to using 17 gift wrappings out of 17.
+This is a benchmark based on the ~ 100,000 apps, i.e. without any constraint, which leads to using 17 gift wrappings out of 17.
 
 For this benchmark with `optuna`, each trial requires 12 to 15 seconds.
 
